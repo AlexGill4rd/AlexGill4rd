@@ -55,7 +55,7 @@
   <a href="https://www.youtube.com/watch?v=J3CPGCDxpS4"><b>AutoGrow</b></a>: a machine that grows a plant from seed on its own<br>
   <b>Farmdle</b>: idle farming game in Java and LibGDX<br>
   <b>ClipHunter</b>: turns stream VODs into vertical clips<br>
-  <sub>Older fun stuff: <a href="https://github.com/AlexGill4rd/MCTetris">MCTetris</a> · <a href="https://github.com/AlexGill4rd/age-grid">age-grid</a> · <a href="https://github.com/AlexGill4rd/OnlineDrawer">OnlineDrawer</a> · <a href="https://github.com/AlexGill4rd/ColorGuesser">ColorGuesser</a> · <a href="https://github.com/AlexGill4rd/DaysLoop">DaysLoop</a></sub>
+  <sub>Older fun stuff: <a href="https://github.com/AlexGill4rd/MCTetris">MCTetris</a> · <a href="https://github.com/AlexGill4rd/DaysLoop">DaysLoop</a></sub>
 </p>
 
 <h3 align="center">What I work with</h3>
