@@ -62,8 +62,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,swift,cs,java,postgres,docker&theme=dark">
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,swift,cs,java,postgres,docker&theme=light" alt="TypeScript, React, Next.js, Node.js, Swift, C#, Java, PostgreSQL, Docker">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cnodejs%2Cswift%2Ccs%2Cjava%2Cpostgres%2Cdocker&theme=dark">
+    <img src="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cnodejs%2Cswift%2Ccs%2Cjava%2Cpostgres%2Cdocker&theme=light" alt="TypeScript, React, Next.js, Node.js, Swift, C#, Java, PostgreSQL, Docker">
   </picture>
 </p>
 
